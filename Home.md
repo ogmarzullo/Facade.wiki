@@ -1,4 +1,4 @@
-![Foto](https://drive.google.com/open?id=0B29Vnv0szWGKWDBadU92SVZpVzA)
+![Foto](https://github.com/ogmarzullo/Facade/blob/master/logo.jpg)
 # **Trabalho Padrões de Desenvolvimento - Facade**
 
 #### **Curso:** Análise e Desenvolvimento de Sistemas 
