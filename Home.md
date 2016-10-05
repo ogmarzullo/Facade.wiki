@@ -1,5 +1,5 @@
 ![Foto](https://github.com/ogmarzullo/Facade/blob/master/logo.jpg)
-# **Trabalho Padrões de Desenvolvimento - Facade**
+# **Trabalho Padrões de Desenvolvimento - Façade**
 
 #### *Curso:* Análise e Desenvolvimento de Sistemas 
 #### *Docente:* Prof. Angelo Luz
