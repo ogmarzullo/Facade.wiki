@@ -2,10 +2,10 @@
 # **Trabalho Padrões de Desenvolvimento - Façade**
 
 #### *Curso:* Análise e Desenvolvimento de Sistemas 
-#### *Docente:* Prof. Angelo Luz
-#### *Discentes:* Otávio Garcia Marzullo
+#### *Docente:* Prof. Angelo Gonçalves Luz
+#### *Discente:* Otávio Garcia Marzullo
 #### *E-mail:* otaviogarciamarzullo@gmail.com 
-#### *Padrões de Desenvolvimento escolhido:* Facade 
+#### *Padrões de Desenvolvimento escolhido:* Façade 
 
 ### *História:*
   O uso de padrões surgiu na arquitetura civil e posteriormente, o mesmo conceito foi utilizado na computação, nas áreas de engenharia de software e interação humano-computador.
