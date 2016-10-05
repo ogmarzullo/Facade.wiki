@@ -1,11 +1,11 @@
 ![Foto](https://github.com/ogmarzullo/Facade/blob/master/logo.jpg)
 # **Trabalho Padrões de Desenvolvimento - Facade**
 
-#### *Curso:*Análise e Desenvolvimento de Sistemas 
-#### *Docente*: Prof. Angelo Luz
-#### *Discentes*: Otávio Garcia Marzullo
-#### *E-mail*: otaviogarciamarzullo@gmail.com 
-#### *Padrões de Desenvolvimento escolhido*: Facade 
+#### *Curso:* Análise e Desenvolvimento de Sistemas 
+#### *Docente:* Prof. Angelo Luz
+#### *Discentes:* Otávio Garcia Marzullo
+#### *E-mail:* otaviogarciamarzullo@gmail.com 
+#### *Padrões de Desenvolvimento escolhido:* Facade 
 
 ### *História:*
   O uso de padrões surgiu na arquitetura civil e posteriormente, o mesmo conceito foi utilizado na computação, nas áreas de engenharia de software e interação humano-computador.
