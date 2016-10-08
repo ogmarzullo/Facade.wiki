@@ -24,4 +24,4 @@ ______
   O Padrão Façade nos permite desconectar a implementação do cliente de qualquer subsistema. Assim, se quiséssemos acrescentar novas funcionalidades no subsistema seria necessário apenas alterar a Façade ao invés de alterar diversos pontos do sistema.
   
 ### *Conclusão:* 
-  O Padrão Façade é utilizado quando precisamos simplificar e unificar uma interface grande ou um conjunto complexo de interfaces. Uma das vantagens do padrão Façade é desconectar o cliente de um subsistema complexo. Um sistema pode ter diversos Façades simplificando diversos pontos do programa.
+  O Padrão Façade é utilizado quando precisamos simplificar e unificar uma interface grande ou um conjunto complexo de interfaces.
