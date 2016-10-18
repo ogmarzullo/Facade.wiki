@@ -8,7 +8,52 @@
 #### *Padrões de Desenvolvimento escolhido:* Façade 
 ______
 
+### *Padrão de Projeto*
+Existem 23 padrões de projetos definidos pelo livro Padrões de Projetos, que são separados em três grupos, cada um dos grupos visa solucionar um tipo de cenário com um determinado problema.
+
+### *Classificação dos Padrões de Projeto*
+![Foto](https://github.com/ogmarzullo/Facade/blob/master/classificacao_padroes.png)
+
+### *Padrões de Criação*
+   Fornecem um guia de como instanciar objetos.
+
+* Abstract Factory
+* Builder
+* Factory Method
+* Prototype
+* Singleton
+
+### Padrões estruturais
+   Deﬁnem caminhos comuns para a organização de diferentes tipos de objetos, facilitando sua integração e colaboração mutua.
+
+* Adapter
+* Bridge
+* Composite
+* Decorator
+* Facade
+* Flyweight
+* Proxy
+
+###*Padrões comportamentais*
+   São projetados para organizar, gerenciar e combinar diferentes comportamentos.
+
+* Chain of Responsibility
+* Command
+* Interpreter
+* Iterator
+* Mediator
+* Memento
+* Observer
+* State
+* Strategy
+* Template Method
+*Visitor
+
 ### *Diagrama de Classes:*
+* Diagrama de Classe utilizando o padrão Facade
+![Foto](https://github.com/ogmarzullo/Facade/blob/master/Class%20Diagram%2001%20-%20Computer%20Facade.png)
+
+* Diagram de Classe não utilizando o padrão Facade
 ![Foto](https://github.com/ogmarzullo/Facade/blob/master/Class%20Diagram%2002%20-%20Computer.png)
 
 ### *História:*
