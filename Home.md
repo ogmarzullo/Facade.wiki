@@ -9,7 +9,7 @@
 ______
 
 ### *Diagrama de Classes:*
-[Diagrama]()
+![Foto](https://github.com/ogmarzullo/Facade/blob/master/Class%20Diagram%2002%20-%20Computer.png)
 
 ### *História:*
   O uso de padrões surgiu na arquitetura civil e posteriormente, o mesmo conceito foi utilizado na computação, nas áreas de engenharia de software e interação humano-computador.
